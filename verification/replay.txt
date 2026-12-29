@@ -1,0 +1,41 @@
+sign chart 0 nu 0 direct balances passed
+sign chart 0 nu 1 direct balances passed
+sign chart 0 nu 2 direct balances passed
+sign chart 0 nu 3 direct balances passed
+sign chart 0 nu 4 direct balances passed
+r 3 degree 0 positive roots 0 zero False
+r 4 degree 2 positive roots 0 zero False
+r 5 degree 6 positive roots 1 zero False
+r 6 degree 11 positive roots 0 zero False
+sign chart 1 nu 0 direct balances passed
+sign chart 1 nu 1 direct balances passed
+sign chart 1 nu 2 direct balances passed
+sign chart 1 nu 3 direct balances passed
+sign chart 1 nu 4 direct balances passed
+r 3 degree 0 positive roots 0 zero False
+r 4 degree 2 positive roots 1 zero False
+r 5 degree 6 positive roots 2 zero False
+r 6 degree 11 positive roots 2 zero False
+r 3 gcd over Q = 1
+r 4 gcd over Q = 1
+r 5 gcd over Q = 1
+r 6 gcd over Q = 1
+Verified shell_exact.json
+0 1/32 strictly positive 12 smallest coeff 3.686590942800578
+1/32 5/128 strictly positive 12 smallest coeff 3.686590942800578
+5/128 3/64 strictly positive 12 smallest coeff 20.340598502355693
+3/64 1/16 strictly positive 12 smallest coeff 160.99146608548088
+1/16 1/8 strictly positive 12 smallest coeff 1337.6109073884538
+1/8 1/4 strictly positive 12 smallest coeff 83933.97311892403
+1/4 None strictly positive 12 smallest coeff 14220959.735697398
+Verified positive.json
+s n K R 1 1 1 1 m [2, 3] N 11 determinant digits 6
+s n K R 2 2 2 31 m [3, 4, 5, 16] N 54 determinant digits 17
+s n K R 3 4 7 37 m [8, 9, 10, 11, 26, 27] N 97 determinant digits 36
+s n K R 3 7 7 23 m [8, 9, 10, 11, 26, 27] N 109 determinant digits 47
+Verified rational_checks.json
+r 3 n 4 K 7 nu 1/32 scales [8, 9] N 35 worst sufficient 566 det mod 998244353 209631336
+r 4 n 3 K 7 nu 1/17 scales [8, 9, 10, 23] N 78 worst sufficient 2031 det mod 998244353 718291645
+r 5 n 2 K 2 nu 1/19 scales [3, 4, 5, 11, 20, 34] N 110 worst sufficient 4415 det mod 998244353 261733361
+r 6 n 4 K 7 nu 1/32 scales [8, 9, 10, 11, 12, 29, 31, 80] N 260 worst sufficient 7778 det mod 998244353 750761738
+r 7 n 5 K 7 nu 1/40 scales [8, 9, 10, 11, 12, 13, 32, 33, 62, 82] N 276 worst sufficient 12060 det mod 998244353 593141169

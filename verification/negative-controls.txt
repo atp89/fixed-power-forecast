@@ -1,0 +1,4 @@
+Distinct labels admit an extra closing triad (15, 11) (18, 0) (33, 11)
+Its palinstrophy cosine coefficient is -42528/865
+Equality in the sparseGrid cardinality condition fails as expected
+Ordered incidence enumeration passed for s=1 through s=10

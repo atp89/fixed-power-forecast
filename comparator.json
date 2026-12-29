@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Ray",
+  "theorem_names": [
+    "PhaseGrid.sparseGrid",
+    "PhaseGrid.triadGrid",
+    "PhaseGrid.commonCutoff",
+    "PhaseGrid.cutoffFromRay"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

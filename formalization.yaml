@@ -1,0 +1,92 @@
+version: "v0.4"
+project:
+  name: "From two Vandermonde limits to a quadratic frequency cutoff"
+  description: >-
+    We derive a simultaneous cutoff for finitely many polynomial matrix
+    families from entrywise convergence to two scaled Vandermonde blocks,
+    a column degree bound and a constant-term identity at nonresonant
+    inputs. With 4s linear frequency labels and at most three incident at
+    each coordinate, we choose integer scales above K and at most
+    K+156s^2+20s+3. This preserves rank and excludes accidental equalities
+    and additive triples. One interval of positive amplitudes preserves rank
+    in every model. The paper uses this implication to study short-time
+    prediction of energy and enstrophy at fixed Fourier magnitudes. Its
+    Fourier expansion and PDE estimates are outside the formal claim.
+  authors:
+    - "Amos Poznanski"
+  responsible_maintainers: ["Amos Poznanski"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO, math.RA, math.AP]
+  msc2020: ["05D40", "15A15", "35Q30"]
+sources:
+  - title: "Sharp short-time prediction costs for energy and enstrophy at fixed Fourier magnitudes"
+    type: paper
+    authors: ["Amos Poznanski"]
+    relationship: formalizes
+    note: >-
+      The accompanying manuscript in FixedPower.pdf, Sections 6 and 6.1,
+      Lemma 3 through Corollary 4b. The project originated in a private XL-D16/D17 research
+      program. The formalized selection argument is independent of the
+      numerical experiment. The paper's other claims have separate scopes.
+  - title: "Combinatorial Nullstellensatz"
+    authors: ["Noga Alon"]
+    type: paper
+    relationship: background
+    url: "https://web.math.princeton.edu/~nalon/PDFS/null2.pdf"
+    note: >-
+      The finite grid principle underlies the alternative product-polynomial
+      proof. The Lean proof instead moves one coordinate at a time using
+      univariate root bounds from Mathlib. We claim no priority for the
+      general polynomial grid principle.
+related_formalizations:
+  - id: "https://github.com/atp89/critical-prediction-dimension"
+    relationship: independent
+    note: >-
+      The same author previously studied a probabilistic coding problem
+      with fixed marginals and posterior atoms. The present formalization
+      concerns polynomial matrices and frequency selection. It shares no
+      proof dependency with that project.
+status:
+  scope: >-
+    Four selected theorems on polynomial matrices, from entrywise limits
+    through integer frequency selection to a common amplitude interval.
+    Additional lemmas in the repository are outside the comparison targets.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.36.0, Mathlib v4.36.0, Lake, Git, Python and Typst."
+      prompting_notes: >-
+        Amos Poznanski directed the research, requested a fresh adversarial
+        review, Lean proofs, Comparator verification and repository preparation.
+  notes: >-
+    Codex developed the mathematical argument, wrote the formal proofs,
+    verification scripts and exposition. Earlier QFON searches explored
+    scalar forecasts. No QFON output is used as a proof premise.
+fidelity:
+  divergences: >-
+    The standalone grid lemmas start from a nonsingular sample. The final
+    theorem instead takes the two entrywise limit blocks, the column
+    degree bound, sparse label incidence and a common cleared constant-term
+    identity for finitely many models as hypotheses. It concludes the
+    scale bound and a uniform amplitude interval. Fourier dynamics,
+    stabilization of the PDE jets, the Borsuk-Ulam argument and the sensor
+    theorem are outside the comparison targets.
+review:
+  status: self-assessed
+  notes: >-
+    Internal AI-assisted adversarial review and local mechanical checks.
+    Independent human review is outstanding. Deliberate statement placeholders
+    are confined to the separate Challenge.
+alignment:
+  namespace: PhaseGrid
+  statements:
+    - {source: "FixedPower.pdf, Section 6, Lemma 3", lean: PhaseGrid.sparseGrid, module: Solution, status: proved}
+    - {source: "FixedPower.pdf, Section 6, Corollary 4", lean: PhaseGrid.triadGrid, module: Solution, status: proved}
+    - {source: "FixedPower.pdf, Section 6.1, Lemma 4a", lean: PhaseGrid.commonCutoff, module: Solution, status: proved}
+    - {source: "FixedPower.pdf, Section 6.1, Corollary 4b", lean: PhaseGrid.cutoffFromRay, module: Ray, status: proved}

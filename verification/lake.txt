@@ -1,0 +1,52 @@
+⚠ [3748/3771] Built Challenge (7.5s)
+warning: Challenge.lean:38:8: declaration uses `sorry`
+warning: Challenge.lean:62:8: declaration uses `sorry`
+warning: Challenge.lean:80:8: declaration uses `sorry`
+warning: Challenge.lean:121:8: declaration uses `sorry`
+ℹ [3749/3771] Built Bands (10s)
+info: Bands.lean:65:0: 'Bands.horizontal' depends on axioms: [propext, Quot.sound]
+info: Bands.lean:66:0: 'Bands.vertical' depends on axioms: [propext, Quot.sound]
+info: Bands.lean:67:0: 'Bands.triad' depends on axioms: [propext, Quot.sound]
+info: Bands.lean:68:0: 'Bands.pos' depends on axioms: [propext, Quot.sound]
+info: Bands.lean:69:0: 'Bands.shapes' depends on axioms: [propext, Quot.sound]
+ℹ [3750/3771] Built Bezout (16s)
+info: Bezout.lean:17:0: 'PhaseCertificate.coeffs3' does not depend on any axioms
+info: Bezout.lean:19:0: 'PhaseCertificate.coeffs4' does not depend on any axioms
+info: Bezout.lean:21:0: 'PhaseCertificate.coeffs5' does not depend on any axioms
+info: Bezout.lean:23:0: 'PhaseCertificate.coeffs6' does not depend on any axioms
+ℹ [3755/3771] Built Repair (14s)
+info: Repair.lean:22:0: 'Repair.failed16' does not depend on any axioms
+info: Repair.lean:30:0: 'Repair.pivot16' does not depend on any axioms
+info: Repair.lean:38:0: 'Repair.failed17' does not depend on any axioms
+info: Repair.lean:46:0: 'Repair.pivot17' does not depend on any axioms
+info: Repair.lean:71:0: 'Repair.dim_value' depends on axioms: [propext, Quot.sound]
+info: Repair.lean:72:0: 'Repair.width_value' depends on axioms: [propext, Quot.sound]
+info: Repair.lean:73:0: 'Repair.moment_loss' depends on axioms: [propext, Quot.sound]
+info: Repair.lean:74:0: 'Repair.injection_loss' depends on axioms: [propext, Quot.sound]
+ℹ [3761/3771] Built SideInfo (32s)
+info: SideInfo.lean:27:0: 'SideInfo.raw' depends on axioms: [propext, Quot.sound]
+info: SideInfo.lean:28:0: 'SideInfo.sensor_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SideInfo.lean:29:0: 'SideInfo.rankcost' depends on axioms: [propext, Quot.sound]
+info: SideInfo.lean:30:0: 'SideInfo.rebate' depends on axioms: [propext, Quot.sound]
+info: SideInfo.lean:31:0: 'SideInfo.example4' does not depend on any axioms
+info: SideInfo.lean:32:0: 'SideInfo.moment_pivot' does not depend on any axioms
+✔ [3762/3773] Built Solution (71s)
+✔ [4092/4102] Built Jet (94s)
+ℹ [4094/4102] Built Phase (100s)
+info: Phase.lean:102:0: 'Phase.dimension' depends on axioms: [propext, Quot.sound]
+info: Phase.lean:103:0: 'Phase.bits' depends on axioms: [propext, Quot.sound]
+info: Phase.lean:104:0: 'Phase.coeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Phase.lean:105:0: 'Phase.inj_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Phase.lean:106:0: 'Phase.phase_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Phase.lean:107:0: 'Phase.spread_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Phase.lean:108:0: 'Phase.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Phase.lean:109:0: 'Phase.moment_loss' depends on axioms: [propext, Quot.sound]
+info: Phase.lean:110:0: 'Phase.injection_loss' depends on axioms: [propext, Quot.sound]
+info: Phase.lean:111:0: 'Phase.band_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4096/4102] Built Blocks (20s)
+info: Blocks.lean:73:0: 'PhaseGrid.limitDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4098/4102] Built Ray (14s)
+info: Ray.lean:75:0: 'PhaseGrid.raySample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ray.lean:76:0: 'PhaseGrid.cutoffFromRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4100/4102] Built PathBounds (90s)
+Build completed successfully (4102 jobs).

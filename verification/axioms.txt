@@ -1,0 +1,45 @@
+'Bands.horizontal' depends on axioms: [propext, Quot.sound]
+'Bands.pos' depends on axioms: [propext, Quot.sound]
+'Bands.shapes' depends on axioms: [propext, Quot.sound]
+'Bands.triad' depends on axioms: [propext, Quot.sound]
+'Bands.vertical' depends on axioms: [propext, Quot.sound]
+'Phase.band_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.bits' depends on axioms: [propext, Quot.sound]
+'Phase.coeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.dimension' depends on axioms: [propext, Quot.sound]
+'Phase.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.inj_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.injection_loss' depends on axioms: [propext, Quot.sound]
+'Phase.moment_loss' depends on axioms: [propext, Quot.sound]
+'Phase.phase_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.spread_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.triad_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseCertificate.coeffs3' does not depend on any axioms
+'PhaseCertificate.coeffs4' does not depend on any axioms
+'PhaseCertificate.coeffs5' does not depend on any axioms
+'PhaseCertificate.coeffs6' does not depend on any axioms
+'PhaseGrid.commonCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.cubeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.cubeUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.cutoffFromRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.limitDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.pairedWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.pathLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.pathUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.raySample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.sparseGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseGrid.triadGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.dim_value' depends on axioms: [propext, Quot.sound]
+'Repair.failed16' does not depend on any axioms
+'Repair.failed17' does not depend on any axioms
+'Repair.injection_loss' depends on axioms: [propext, Quot.sound]
+'Repair.moment_loss' depends on axioms: [propext, Quot.sound]
+'Repair.pivot16' does not depend on any axioms
+'Repair.pivot17' does not depend on any axioms
+'Repair.width_value' depends on axioms: [propext, Quot.sound]
+'SideInfo.example4' does not depend on any axioms
+'SideInfo.moment_pivot' does not depend on any axioms
+'SideInfo.rankcost' depends on axioms: [propext, Quot.sound]
+'SideInfo.raw' depends on axioms: [propext, Quot.sound]
+'SideInfo.rebate' depends on axioms: [propext, Quot.sound]
+'SideInfo.sensor_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
